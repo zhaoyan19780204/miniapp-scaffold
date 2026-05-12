@@ -1,0 +1,44 @@
+.success-page {
+  min-height: 100vh;
+  background: $bg-color;
+}
+
+.success-content {
+  @include flex-center;
+  flex-direction: column;
+  padding: 120px 40px 0;
+}
+
+.success-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: $success-color;
+  color: #fff;
+  font-size: 48px;
+  @include flex-center;
+  margin-bottom: 32px;
+}
+
+.success-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.success-desc {
+  font-size: $font-size;
+  color: $text-secondary;
+}
+
+.success-order {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  margin-top: 24px;
+}
+
+.success-btn {
+  @include btn-primary;
+  margin-top: 80px;
+  width: 400px;
+}

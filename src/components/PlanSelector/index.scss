@@ -1,0 +1,42 @@
+.plan-selector {
+  white-space: nowrap;
+}
+
+.plan-list {
+  display: flex;
+  gap: 20px;
+  padding: 16px 0;
+}
+
+.plan-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 200px;
+  padding: 32px;
+  border: 2px solid $border-color;
+  border-radius: $radius;
+  background: $white;
+
+  &.active {
+    border-color: $primary-color;
+    background: $primary-light;
+  }
+}
+
+.plan-name {
+  font-size: $font-size;
+  font-weight: 600;
+}
+
+.plan-price {
+  font-size: 40px;
+  font-weight: 700;
+  color: $primary-color;
+  margin: 12px 0;
+}
+
+.plan-days {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}

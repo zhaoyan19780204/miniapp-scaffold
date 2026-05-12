@@ -1,0 +1,17 @@
+.empty-state {
+  @include flex-center;
+  flex-direction: column;
+  padding: 80px 0;
+}
+
+.empty-icon {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 24px;
+  opacity: 0.4;
+}
+
+.empty-text {
+  font-size: $font-size;
+  color: $text-secondary;
+}

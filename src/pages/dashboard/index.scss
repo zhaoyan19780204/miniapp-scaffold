@@ -1,0 +1,30 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: $bg-color;
+}
+
+.dashboard-content {
+  padding: 24px;
+}
+
+.welcome-card {
+  @include card;
+  @include flex-between;
+}
+
+.welcome-text {
+  font-size: $font-size-lg;
+  font-weight: 600;
+}
+
+.sub-badge {
+  font-size: $font-size-sm;
+  color: $primary-color;
+  background: $primary-light;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.content-area {
+  margin-top: 24px;
+}

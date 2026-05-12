@@ -1,0 +1,41 @@
+.checkout-page {
+  min-height: 100vh;
+  background: $bg-color;
+}
+
+.checkout-content {
+  padding: 24px;
+}
+
+.checkout-summary {
+  @include card;
+  margin-top: 32px;
+}
+
+.summary-row {
+  @include flex-between;
+  padding: 12px 0;
+
+  &:not(:last-child) {
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.summary-label {
+  font-size: $font-size;
+  color: $text-secondary;
+}
+
+.summary-value {
+  font-size: $font-size;
+}
+
+.summary-price {
+  font-size: $font-size-xl;
+  font-weight: 700;
+  color: $primary-color;
+}
+
+.checkout-action {
+  margin-top: 48px;
+}

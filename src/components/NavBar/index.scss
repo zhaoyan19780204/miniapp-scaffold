@@ -1,0 +1,33 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: #fff;
+  border-bottom: 1px solid $border-color;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.navbar-back {
+  position: absolute;
+  left: 16px;
+  font-size: 28px;
+  color: $primary-color;
+}
+
+.navbar-title {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.navbar-placeholder {
+  position: absolute;
+  right: 16px;
+}
