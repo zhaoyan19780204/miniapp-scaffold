@@ -4,3 +4,4 @@ dist/
 .rn_temp/
 .DS_Store
 *.log
+.swc/
